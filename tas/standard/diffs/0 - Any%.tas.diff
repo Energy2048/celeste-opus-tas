@@ -1,0 +1,8 @@
+--- a78f65e/0 - Any%.tas
++++ new/0 - Any%.tas
+@@ -1,4 +1,4 @@
+-FileTime: 21:20.168(75304)
++FileTime: 21:20.134(75302)
+ #Start from Begin
+ 
+ Read,StartFullGameFile

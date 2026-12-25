@@ -1,0 +1,5 @@
+elapsed 24s
+D2C_R_SR_U_1277.tas success ['Timer: 0:21.709(1277)'] {}
+D2B_R_SR_U_5808.tas notFinished ['Timer: 1:42.000(6000)'] {'abort': {'filePath': None, 'fileLine': None, 'currentInput': None}}
+D2A_R_SR_U_8806.tas success ['AreaComplete'] {}
+exit 0

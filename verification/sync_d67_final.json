@@ -1,0 +1,632 @@
+{
+ "D6C_R": {
+  "record": {
+   "status": "success",
+   "timer": 1843,
+   "dashes": 9,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s004.tas",
+    "status": "success",
+    "gameInfo": "Pos:   2437.238157942891, 1169.431595265865\nSpeed: 87.427093505859, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[02] Timer: 0:31.331(1843)\n\nSID: 6HH (6X-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   }
+  },
+  "best": {
+   "timer": 1842,
+   "dashes": 9,
+   "presses": [
+    9,
+    9
+   ],
+   "active": [
+    0
+   ],
+   "shift": 0,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s006.tas",
+    "status": "success",
+    "gameInfo": "Pos:   2437.238157942891, 1169.431595265865\nSpeed: 87.427093505859, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[02] Timer: 0:31.314(1842)\n\nSID: 6HH (6X-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   },
+   "changes": [
+    "00.0@501(-1)"
+   ]
+  },
+  "left_out": []
+ },
+ "D7C_R": {
+  "record": {
+   "status": "success",
+   "timer": 2726,
+   "dashes": 42,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s005.tas",
+    "status": "success",
+    "gameInfo": "Pos:   4543.621063888073, -857.446068704128\nSpeed: 87.517364501953, 170.875061035156\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(170.88)\n[03] Timer: 0:46.342(2726)\n\nSID: 7HH (7X-Summit)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   }
+  },
+  "best": {
+   "timer": 2630,
+   "dashes": 42,
+   "presses": [
+    42,
+    42
+   ],
+   "active": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "shift": 0,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s015.tas",
+    "status": "success",
+    "gameInfo": "Pos:   4546.114172779024, -878.647158086300\nSpeed: 87.652770996094, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[03] Timer: 0:44.710(2630)\n\nSID: 7HH (7X-Summit)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   },
+   "changes": [
+    "01@117(-8)",
+    "03@1290(-14)",
+    "03@2222(-2)",
+    "03@2622(-72)"
+   ]
+  },
+  "left_out": [
+   "02@825(-6)"
+  ]
+ },
+ "D6B_R": {
+  "record": {
+   "status": "success",
+   "timer": 15225,
+   "dashes": 74,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s000.tas",
+    "status": "success",
+    "gameInfo": "Pos:   16642.766074046493, 5437.461541593075\nSpeed: 0.000000000000, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nMaxFall(160)\n[d-05] Timer: 4:18.825(15225)\n\nSID: 6H (6H-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   }
+  },
+  "best": {
+   "timer": 15203,
+   "dashes": 74,
+   "presses": [
+    74,
+    74
+   ],
+   "active": [
+    0,
+    2,
+    3,
+    4,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shift": 0,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s027.tas",
+    "status": "success",
+    "gameInfo": "Pos:   16642.766074046493, 5437.461541593075\nSpeed: 0.000000000000, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nMaxFall(160)\n[d-05] Timer: 4:18.451(15203)\n\nSID: 6H (6H-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   },
+   "changes": [
+    "a-06.0@3783(-1)",
+    "b-03.0@5266(-3)",
+    "b-08.0@7035(-1)",
+    "b-10.0@7772(-7)",
+    "c-01.0@8608(-1)",
+    "c-03.3@10438(-1)",
+    "d-00.0@11718(-5)",
+    "d-01.2@12223(-1)",
+    "d-01.3@12375(-1)",
+    "d-03.4@13953(-1)"
+   ]
+  },
+  "left_out": [
+   "c-00.2@8201(-1)",
+   "c-03.1@9914(-15)",
+   "d-03.4@14059(-4)"
+  ]
+ },
+ "D7B_R": {
+  "record": {
+   "status": "success",
+   "timer": 23150,
+   "dashes": 179,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s001.tas",
+    "status": "success",
+    "gameInfo": "Pos:   14070.236718311906, -18241.202108278871\nSpeed: 89.954849243164, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[g-03] Timer: 6:33.550(23150)\n\nSID: 7H (7H-Summit)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   }
+  },
+  "best": {
+   "timer": 23064,
+   "dashes": 179,
+   "presses": [
+    188,
+    188
+   ],
+   "active": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    21,
+    22
+   ],
+   "shift": 0,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s040.tas",
+    "status": "success",
+    "gameInfo": "Pos:   14070.236718311906, -18241.202108278871\nSpeed: 89.954849243164, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[g-03] Timer: 6:32.088(23064)\n\nSID: 7H (7H-Summit)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   },
+   "changes": [
+    "a-01@713(-1)",
+    "a-03@2128(-1)",
+    "b-00@2863(-7)",
+    "b-01@3389(-2)",
+    "c-00@6182(-3)",
+    "d-03@9737(-4)",
+    "e-00@10305(-3)",
+    "e-00@10636(-1)",
+    "e-02@11600(-2)",
+    "e-03@11994(-1)",
+    "e-03@12231(-2)",
+    "g-00@15496(-1)",
+    "g-00@16771(-13)",
+    "g-01@17510(-15)",
+    "g-01@18075(-7)",
+    "g-01@18755(-4)",
+    "g-02@20107(-4)",
+    "g-02@21409(-14)",
+    "g-02@22421(-1)"
+   ]
+  },
+  "left_out": [
+   "d-00@8111(-50)",
+   "g-01@19127(-8)",
+   "g-02@20738(-2)",
+   "g-03@22993(-19)",
+   "g-03@23243(-1)",
+   "g-03@23435(-6)"
+  ]
+ },
+ "D6A_R": {
+  "record": {
+   "status": "success",
+   "timer": 25620,
+   "dashes": 34,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s002.tas",
+    "status": "success",
+    "gameInfo": "AreaComplete\n\nSID: 6 (6-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   }
+  },
+  "best": {
+   "timer": 25575,
+   "dashes": 34,
+   "presses": [
+    34,
+    34
+   ],
+   "active": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    19,
+    22,
+    23,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "shift": 0,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s065.tas",
+    "status": "success",
+    "gameInfo": "AreaComplete\n\nSID: 6 (6-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   },
+   "changes": [
+    "00.0@1266(-1)",
+    "01.0@1656(-1)",
+    "02.0@2089(-2)",
+    "04.0@3866(-1)",
+    "05.0@4534(-1)",
+    "07.0@5061(-3)",
+    "11.0@6212(-4)",
+    "19.0@8831(-1)",
+    "b-01.0@9970(-1)",
+    "boss-02.4@14314(-1)",
+    "boss-06.1@16451(-2)",
+    "boss-07.0@16925(-1)",
+    "boss-11.0@18928(-1)",
+    "boss-11.2@19377(-13)",
+    "boss-12.2@19825(-1)",
+    "boss-13.0@20362(-1)",
+    "boss-13.1@20486(-3)",
+    "boss-13.2@20634(-1)",
+    "boss-16.1@21432(-1)",
+    "boss-18.2@22994(-2)",
+    "boss-18.3@23210(-2)",
+    "boss-20.0@24775(-1)"
+   ]
+  },
+  "left_out": [
+   "14b.0@7051(-31)",
+   "boss-00.2@12395(-2)",
+   "boss-01.0@12753(-1)",
+   "boss-01.1@12935(-1)",
+   "boss-01.2@13095(-8)",
+   "boss-01.3@13265(-4)",
+   "boss-01.4@13508(-5)",
+   "boss-01.5@13600(-2)",
+   "boss-03.2@15183(-6)",
+   "boss-04.0@15629(-2)",
+   "boss-08.1@17498(-27)",
+   "boss-08.2@17698(-2)",
+   "boss-08.3@17856(-1)",
+   "boss-09.1@18193(-1)",
+   "boss-10.0@18539(-2)",
+   "boss-10.1@18730(-1)"
+  ]
+ },
+ "D7A_R": {
+  "record": {
+   "status": "success",
+   "timer": 37990,
+   "dashes": 167,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s003.tas",
+    "status": "success",
+    "gameInfo": "AreaComplete\n\nSID: 7 (7-Summit)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   }
+  },
+  "best": {
+   "timer": 37865,
+   "dashes": 167,
+   "presses": [
+    182,
+    179
+   ],
+   "active": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    17,
+    18,
+    19,
+    20,
+    22,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "shift": 0,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s019.tas",
+    "status": "success",
+    "gameInfo": "AreaComplete\n\nSID: 7 (7-Summit)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   },
+   "changes": [
+    "a-02@994(-2)",
+    "a-03@1207(-3)",
+    "a-05@2159(-3)",
+    "b-00@3282(-3)",
+    "b-01@3618(-2)",
+    "b-02@4071(-1)",
+    "b-02b@4482(-2)",
+    "b-06@5262(-1)",
+    "b-07@5447(-1)",
+    "b-08@5881(-4)",
+    "c-00@7510(-1)",
+    "c-02@8182(-1)",
+    "c-03@8496(-4)",
+    "c-07@9715(-1)",
+    "c-08@10089(-30)",
+    "d-01@11711(-2)",
+    "d-03@12597(-4)",
+    "d-05@13357(-5)",
+    "d-06@13965(-4)",
+    "e-02@16475(-4)",
+    "e-10b@20829(-3)",
+    "f-08b@25357(-3)",
+    "f-10b@26408(-3)",
+    "g-00@28643(-1)",
+    "g-00b@29093(-1)",
+    "g-00b@29254(-1)",
+    "g-00b@29845(-1)",
+    "g-00b@29988(-1)",
+    "g-00b@30734(-1)",
+    "g-01@32140(-1)",
+    "g-01@32340(-7)",
+    "g-01@32901(-5)",
+    "g-01@33595(-7)",
+    "g-01@35161(-1)",
+    "g-01@35446(-1)",
+    "g-03@37460(-3)",
+    "g-03@38165(-1)",
+    "g-03@38249(-1)",
+    "g-03@38480(-5)"
+   ]
+  },
+  "left_out": [
+   "d-00@11107(-8)",
+   "e-05@17186(-18)",
+   "e-05@17557(-23)",
+   "e-05@17847(-11)",
+   "e-05@17931(-42)",
+   "e-06@18320(-1)",
+   "e-06@18383(-92)",
+   "e-07@19634(-26)"
+  ]
+ },
+ "D6C_R_v2": {
+  "record": {
+   "status": "success",
+   "timer": 1843,
+   "dashes": 9,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s004.tas",
+    "status": "success",
+    "gameInfo": "Pos:   2437.238157942891, 1169.431595265865\nSpeed: 87.427093505859, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[02] Timer: 0:31.331(1843)\n\nSID: 6HH (6X-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   }
+  },
+  "best": {
+   "timer": 1842,
+   "dashes": 9,
+   "presses": [
+    9,
+    9
+   ],
+   "active": [
+    2
+   ],
+   "shift": 0,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s012.tas",
+    "status": "success",
+    "gameInfo": "Pos:   2437.238157942891, 1169.431595265865\nSpeed: 87.427093505859, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[02] Timer: 0:31.314(1842)\n\nSID: 6HH (6X-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   },
+   "changes": [
+    "00.0@501(-1)"
+   ]
+  },
+  "left_out": []
+ },
+ "D6C_R_v3": {
+  "record": {
+   "status": "success",
+   "timer": 1843,
+   "dashes": 9,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s004.tas",
+    "status": "success",
+    "gameInfo": "Pos:   2437.238157942891, 1169.431595265865\nSpeed: 87.427093505859, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[02] Timer: 0:31.331(1843)\n\nSID: 6HH (6X-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   }
+  },
+  "best": {
+   "timer": 1842,
+   "dashes": 9,
+   "presses": [
+    9,
+    9
+   ],
+   "active": [
+    0
+   ],
+   "shift": 0,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s013.tas",
+    "status": "success",
+    "gameInfo": "Pos:   2437.238157942891, 1169.431595265865\nSpeed: 87.427093505859, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[02] Timer: 0:31.314(1842)\n\nSID: 6HH (6X-Reflection)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   },
+   "changes": [
+    "00.0@416(-1)"
+   ]
+  },
+  "left_out": []
+ },
+ "D7C_R_v2": {
+  "record": {
+   "status": "success",
+   "timer": 2726,
+   "dashes": 42,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s005.tas",
+    "status": "success",
+    "gameInfo": "Pos:   4543.621063888073, -857.446068704128\nSpeed: 87.517364501953, 170.875061035156\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(170.88)\n[03] Timer: 0:46.342(2726)\n\nSID: 7HH (7X-Summit)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   }
+  },
+  "best": {
+   "timer": 2645,
+   "dashes": 42,
+   "presses": [
+    42,
+    42
+   ],
+   "active": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "shift": 0,
+   "entry": {
+    "file": "/Users/exgota/.cache/tas-celeste-oracle/d67/s020.tas",
+    "status": "success",
+    "gameInfo": "Pos:   4546.114172779024, -878.647158086300\nSpeed: 87.652770996094, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[03] Timer: 0:44.965(2645)\n\nSID: 7HH (7X-Summit)",
+    "additionalInfo": {
+     "abort": null,
+     "crash": null,
+     "wrongTime": null,
+     "assertFailed": null
+    }
+   },
+   "changes": [
+    "01@127(-7)",
+    "03@1307(-9)",
+    "03@2222(-2)",
+    "03@2638(-63)"
+   ]
+  },
+  "left_out": [
+   "02@825(-6)"
+  ]
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "entries": [
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/6A_std_15849.tas",
+   "status": "success",
+   "gameInfo": "AreaComplete\n\nSID: 6 (6-Reflection)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/Any_std_75302/0 - Any%.tas",
+   "status": "success",
+   "gameInfo": "OuiJournal ",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/7C_mindash_2630.tas",
+   "status": "success",
+   "gameInfo": "Pos:   4546.114172779024, -878.647158086300\nSpeed: 87.652770996094, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[03] Timer: 0:44.710(2630)\n\nSID: 7HH (7X-Summit)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/4B_mindash_11181.tas",
+   "status": "success",
+   "gameInfo": "Pos:   13553.702565103769, -2797.613838672638\nSpeed: 87.427093505859, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 82.50 StNormal\nMaxFall(160)\n[end] Timer: 3:10.077(11181)\n\nSID: 4H (4H-GoldenRidge)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/3B_mindash_8822.tas",
+   "status": "success",
+   "gameInfo": "Pos:   10741.498833388090, -396.311369776726\nSpeed: -2.618056535721, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 27.50 StNormal\nMaxFall(160)\n[end] Timer: 2:29.974(8822)\n\nSID: 3H (3H-CelestialResort)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/control_6A_old_time.tas",
+   "status": "wrongTime",
+   "gameInfo": "AreaComplete\n\nSID: 6 (6-Reflection)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": [
+     {
+      "filePath": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/control_6A_old_time.tas",
+      "fileLine": 1825,
+      "oldTime": "4:29.535(15855)",
+      "newTime": "4:29.433(15849)"
+     }
+    ],
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/fallback_6A_15852.tas",
+   "status": "success",
+   "gameInfo": "AreaComplete\n\nSID: 6 (6-Reflection)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/3A_std_11366.tas",
+   "status": "success",
+   "gameInfo": "AreaComplete\n\nSID: 3 (3-CelestialResort)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/1B_mindash_5455.tas",
+   "status": "success",
+   "gameInfo": "Pos:   5010.918475165963, -3200.511913210154\nSpeed: -90.000000000000, 200.687561035156\nVel:   0.000000000000, 0.000000000000\nStamina: 55.00 StNormal\nMaxFall(200.69)\n[end] Timer: 1:32.735(5455)\n\nSID: 1H (1H-ForsakenCity)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/1C_mindash_1465.tas",
+   "status": "success",
+   "gameInfo": "Pos:   2478.668812245130, 0.723716706038\nSpeed: 129.729187011719, -104.062538146973\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nForceMoveR(10)\n[02] Timer: 0:24.905(1465)\n\nSID: 1HH (1X-ForsakenCity)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/2A_mindash_8806.tas",
+   "status": "notFinished",
+   "gameInfo": "Pos:   144.000000000000, 1880.000000000000\nSpeed: 0.000000000000, 0.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StIntroWakeUp\nNoControl\n[end_0] Timer: 2:02.553(7209)\n\nSID: 2 (2-OldSite)",
+   "additionalInfo": {
+    "abort": {
+     "filePath": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/2A_mindash_8806.tas",
+     "fileLine": 1330,
+     "currentInput": "  31"
+    },
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/2B_mindash_5808.tas",
+   "status": "success",
+   "gameInfo": "Pos:   4982.458320856094, -3088.538824617862\nSpeed: 0.000000000000, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[end] Timer: 1:38.736(5808)\n\nSID: 2H (2H-OldSite)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/2C_mindash_1277.tas",
+   "status": "success",
+   "gameInfo": "Pos:   1935.442698866129, -51.651826262474\nSpeed: 207.666503906250, -105.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 0.00 StNormal\nCanDash\n[02] Timer: 0:21.709(1277)\n\nSID: 2HH (2X-OldSite)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/3A_mindash_20698.tas",
+   "status": "success",
+   "gameInfo": "AreaComplete\n\nSID: 3 (3-CelestialResort)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/3C_mindash_1966.tas",
+   "status": "success",
+   "gameInfo": "Pos:   2037.347602963448, -236.534037828445\nSpeed: 85.666671752930, 237.937683105469\nVel:   0.000000000000, 0.000000000000\nStamina: 26.67 StNormal\nMaxFall(237.94)\n[02] Timer: 0:33.422(1966)\n\nSID: 3HH (3X-CelestialResort)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/4A_mindash_13595.tas",
+   "status": "success",
+   "gameInfo": "AreaComplete\n\nSID: 4 (4-GoldenRidge)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/4C_mindash_1846.tas",
+   "status": "success",
+   "gameInfo": "Pos:   3128.417900621891, -386.173158600926\nSpeed: 76.458312988281, 234.375183105469\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nMaxFall(234.38)\n[02] Timer: 0:31.382(1846)\n\nSID: 4HH (4X-GoldenRidge)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/5C_mindash_1234.tas",
+   "status": "success",
+   "gameInfo": "Pos:   2019.614499300718, 11.763169765472\nSpeed: -143.755859375000, 240.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nMaxFall(240)\n[02] Timer: 0:20.978(1234)\n\nSID: 5HH (5X-MirrorTemple)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/6A_mindash_25575.tas",
+   "status": "success",
+   "gameInfo": "AreaComplete\n\nSID: 6 (6-Reflection)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/6B_mindash_15203.tas",
+   "status": "success",
+   "gameInfo": "Pos:   16642.766074046493, 5437.461541593075\nSpeed: 0.000000000000, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nMaxFall(160)\n[d-05] Timer: 4:18.451(15203)\n\nSID: 6H (6H-Reflection)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/6C_mindash_1842.tas",
+   "status": "success",
+   "gameInfo": "Pos:   2437.238157942891, 1169.431595265865\nSpeed: 87.427093505859, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[02] Timer: 0:31.314(1842)\n\nSID: 6HH (6X-Reflection)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/7A_mindash_37865.tas",
+   "status": "success",
+   "gameInfo": "AreaComplete\n\nSID: 7 (7-Summit)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/7B_mindash_23064.tas",
+   "status": "success",
+   "gameInfo": "Pos:   14070.236718311906, -18241.202108278871\nSpeed: 89.954849243164, 160.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nCanDash MaxFall(160)\n[g-03] Timer: 6:32.088(23064)\n\nSID: 7H (7H-Summit)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  }
+ ],
+ "finished": true,
+ "game_starts": 2
+}

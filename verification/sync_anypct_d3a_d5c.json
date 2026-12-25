@@ -1,0 +1,84 @@
+{
+ "entries": [
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/anypct_c01_verify/singles/6B_c01_mod3_11406.tas",
+   "status": "notFinished",
+   "gameInfo": "Pos:   8406.666703820229, 4464.000000000000\nSpeed: 90.000000000000, 0.000000000000\nVel:   90.000179290771, 0.000000000000\nStamina: 110.00 StNormal\nCanDash Coyote(5)\n[c-01] Timer: 3:18.900(11700)\n\nSID: 6H (6H-Reflection)",
+   "additionalInfo": {
+    "abort": {
+     "filePath": null,
+     "fileLine": null,
+     "currentInput": null
+    },
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/anypct_c01_verify/singles/6B_c01_11404.tas",
+   "status": "notFinished",
+   "gameInfo": "Pos:   8406.666703820229, 4464.000000000000\nSpeed: 90.000000000000, 0.000000000000\nVel:   90.000179290771, 0.000000000000\nStamina: 110.00 StNormal\nCanDash Coyote(5)\n[c-01] Timer: 3:18.866(11698)\n\nSID: 6H (6H-Reflection)",
+   "additionalInfo": {
+    "abort": {
+     "filePath": null,
+     "fileLine": null,
+     "currentInput": null
+    },
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/anypct_c01_verify/D3A_R_NOT_VERIFIED.tas",
+   "status": "success",
+   "gameInfo": "AreaComplete\n\nSID: 3 (3-CelestialResort)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/anypct_c01_verify/D5C_R_NOT_VERIFIED.tas",
+   "status": "success",
+   "gameInfo": "Pos:   2019.614499300718, 11.763169765472\nSpeed: -143.755859375000, 240.000000000000\nVel:   0.000000000000, 0.000000000000\nStamina: 110.00 StNormal\nMaxFall(240)\n[02] Timer: 0:20.978(1234)\n\nSID: 5HH (5X-MirrorTemple)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/anypct_c01_verify/bundle_75302/0 - Any%.tas",
+   "status": "success",
+   "gameInfo": "OuiJournal ",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   }
+  },
+  {
+   "file": "/Users/exgota/.cache/tas-celeste-oracle/anypct_c01_verify/bundle_75299/0 - Any%.tas",
+   "status": "unsafeAction",
+   "gameInfo": "OuiChapterPanel ",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": {
+     "filePath": "/Users/exgota/.cache/tas-celeste-oracle/anypct_c01_verify/bundle_75299/0 - Any%.tas",
+     "fileLine": 48,
+     "actual": "<Not found>",
+     "expected": "Celeste/7-Summit"
+    }
+   }
+  }
+ ],
+ "finished": true
+}

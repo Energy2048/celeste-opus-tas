@@ -1,0 +1,35 @@
+[   4s] start 1: 23 files left
+[  59s] the game exited
+[  66s] start 2: 23 files left
+[ 102s] 6A_std_15849.tas success 
+[ 139s] 0 - Any%.tas success 
+[ 140s] 7C_mindash_2630.tas success 
+[ 142s] 4B_mindash_11181.tas success 
+[ 144s] 3B_mindash_8822.tas success 
+[ 152s] control_6A_old_time.tas wrongTime {'wrongTime': [{'filePath': '/Users/exgota/.cache/tas-celeste-oracle/celeste_mega/sync/control_6A_old_time.tas', 'fileLine': 1825, 'oldTime': '4:29.535(15855)', 'newTime': '4:29.433(15849)'}]}
+[ 158s] fallback_6A_15852.tas success 
+[ 164s] 3A_std_11366.tas success 
+[ 165s] 1B_mindash_5455.tas success 
+[ 165s] 1C_mindash_1465.tas success 
+[ 167s] 2B_mindash_5808.tas success 
+[ 167s] 2C_mindash_1277.tas success 
+[ 173s] 3A_mindash_20698.tas success 
+[ 174s] 3C_mindash_1966.tas success 
+[ 179s] 4A_mindash_13595.tas success 
+[ 180s] 4C_mindash_1846.tas success 
+[ 180s] 5C_mindash_1234.tas success 
+[ 188s] 6A_mindash_25575.tas success 
+[ 191s] 6B_mindash_15203.tas success 
+[ 192s] 6C_mindash_1842.tas success 
+[ 203s] 7A_mindash_37865.tas success 
+[ 210s] 7B_mindash_23064.tas success 
+[ 210s] finished
+[ 213s] 23 of 23 files have a result
+Traceback (most recent call last):
+  File "/Volumes/T3/Research/Rattle-Audit/tas_next/videos/celeste_mega/tools/run_steam.py", line 73, in <module>
+    if __name__ == '__main__': sys.exit(main())
+                                        ~~~~^^
+  File "/Volumes/T3/Research/Rattle-Audit/tas_next/videos/celeste_mega/tools/run_steam.py", line 71, in main
+    os.rmdir(LOCK)
+    ~~~~~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/celeste_oracle.lock'
