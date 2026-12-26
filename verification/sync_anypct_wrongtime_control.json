@@ -1,0 +1,28 @@
+{
+ "host": "djlaptop",
+ "run": "C:\\Users\\spusp\\celeste_verify\\runs\\20261226_011828_80494",
+ "entries": [
+  {
+   "file": "/Volumes/T3/Research/Rattle-Audit/tas_next/celeste_anypct_hillclimb/oracle/s5b11/bundle/0 - Any%.tas",
+   "status": "wrongTime",
+   "gameInfo": "OuiJournal ",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": [
+     {
+      "filePath": "C:\\Users\\spusp\\celeste_verify\\runs\\20261226_011828_80494\\0\\0 - Any%.tas",
+      "fileLine": 1,
+      "oldTime": "21:20.100(75300)",
+      "newTime": "21:19.913(75289)"
+     }
+    ],
+    "assertFailed": null
+   },
+   "sha256": "0bca38b831889adf9bd37f219a8cc0cc32f79d8af6c42034083f8984e4443e8c"
+  }
+ ],
+ "finished": true,
+ "game_starts": 1,
+ "seconds": 100
+}

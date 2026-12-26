@@ -1,0 +1,21 @@
+{
+ "host": "djlaptop",
+ "run": "C:\\Users\\spusp\\celeste_verify\\runs\\20261226_041413_99581",
+ "entries": [
+  {
+   "file": "/Volumes/T3/Research/Rattle-Audit/tas_next/celeste_anypct_hillclimb/oracle/best75283/bundle/0 - Any%.tas",
+   "status": "success",
+   "gameInfo": "OuiJournal ",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": null,
+    "assertFailed": null
+   },
+   "sha256": "9605b27f2d4d2bc9e35def7daace8b9ab60db25f194ee860a12b2256d1215b8f"
+  }
+ ],
+ "finished": true,
+ "game_starts": 1,
+ "seconds": 64
+}

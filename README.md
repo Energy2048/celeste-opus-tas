@@ -1,7 +1,7 @@
 <h1 align="center">Celeste Opus TAS</h1>
 
 <p align="center">
-  21 verified improvements to the community Celeste TAS files, found by Opus 5.6
+  Sub-21:20 Celeste Any% TAS (21:19.811, -21 frames) and 24 chapter improvements, found by Opus 5.6
 </p>
 
 <p align="center">
@@ -14,13 +14,19 @@ Every file was played end-to-end in a licensed Steam copy of Celeste 1.4.0.0 (`E
 
 ### Standard (`VampireFlower/CelesteTAS @ a78f65e`)
 
-| Run | Standing WR | New | Saved | File | Standing credit |
-|---|---|---|---|---|---|
-| **Any%** | `21:20.168(75304)` | **`21:20.134(75302)`** | **-2f** (-0.03s) | [`0 - Any%.tas`](tas/standard/any_percent_overlay/0 - Any%.tas) | CelesteTAS community (3A by blur, 2026-12-21) (2026-12-23) |
-| **3A** | `3:13.239(11367)` | **`3:13.222(11366)`** | **-1f** (-0.02s) | [`3A.tas`](tas/standard/3A.tas) | blur (2026-12-21) |
-| **6A** | `4:29.535(15855)` | **`4:29.433(15849)`** | **-6f** (-0.10s) | [`6A.tas`](tas/standard/6A.tas) | CelesteTAS community (2026-12-24) |
+Full-game `0 - Any%.tas` drops from `21:20.168 (75,304)` to **`21:19.811 (75,283)`** (**-21 frames / -0.357s**, completing from a new save file to `OuiJournal`).
 
-`Any%` combines the `-1f` save in `3A` and `-1f` in `6HC`/`6AC` and completes from a new save file to `OuiJournal` (`21:20.134`).
+| Run | Standing WR | New | Saved | File | Where |
+|---|---|---|---|---|---|
+| **Any%** | `21:20.168(75304)` | **`21:19.811(75283)`** | **-21f** (-0.357s) | [`0 - Any%.tas`](tas/standard/any_percent_overlay/0 - Any%.tas) | 3A -1f, 4A -1f, 5B -12f, 6AC -1f, 6B -5f, 7A -1f |
+| **3A** | `3:13.239(11367)` | **`3:13.222(11366)`** | **-1f** (-0.017s) | [`3A.tas`](tas/standard/3A.tas) | room 08-c |
+| **4A** | `1:46.318(6254)` | **`1:46.301(6253)`** | **-1f** (-0.017s) | [`4A.tas`](tas/standard/4A.tas) | rooms a-04, a-05 |
+| **5B** | `1:39.093(5829)` | **`1:38.889(5817)`** | **-12f** (-0.204s) | [`5B.tas`](tas/standard/5B.tas) | rooms c-01, c-02 |
+| **6A** | `4:29.535(15855)` | **`4:29.433(15849)`** | **-6f** (-0.102s) | [`6A.tas`](tas/standard/6A.tas) | rooms 02b, 11, 20, b-02 |
+| **6B** | `3:13.953(11409)` | **`3:13.868(11404)`** | **-5f** (-0.085s) | [`6B.tas`](tas/standard/6B.tas) | b-03 -1, b-05 -1, c-01/c-02 -1, d-02 -2 |
+| **7A** | `6:37.545(23385)` | **`6:37.528(23384)`** | **-1f** (-0.017s) | [`7A.tas`](tas/standard/7A.tas) | room g-01 |
+
+`Any%` combines `3A` (-1f), `4A` (-1f), `5B` (-12f), `6AC`/`6HC` (-1f), `6B` (-5f), and `7A` (-1f). `6A` (-6f) is a standalone chapter improvement (`Any%` takes the `6B` cassette route instead of finishing `6A`).
 
 ### Minimum Dashes, Restricted (`Cr33pyCat/celeste-dashless @ 957be79`)
 
@@ -63,14 +69,14 @@ Every file was played end-to-end in a licensed Steam copy of Celeste 1.4.0.0 (`E
 ## What these are
 
 - **Built on community routes:** Each file starts from the public community TAS file listed above and optimizes specific rooms using automated C++ search written and run by Opus 5.6. Original authors are credited per file, and unified diffs against upstream live in [`tas/standard/diffs/`](tas/standard/diffs) and [`tas/min_dashes/diffs/`](tas/min_dashes/diffs).
-- **Legal inputs only:** No ACE, no RAM edits, no new glitches, zero opposite-direction inputs (`L+R` or `U+D`), zero added pauses (`S`), zero added `SaveAndQuitReenter` commands, and identical in-game dash counts on every Minimum Dashes chapter.
-- **Unreviewed:** Sync-checked locally in Steam Celeste 1.4.0.0, not yet submitted to or reviewed by community verifiers.
+- **Legal inputs only:** No ACE, no RAM edits, no new glitches, zero opposite-direction inputs (`L+R` or `U+D`) across every modified file, zero added pauses (`S`) or `SaveAndQuitReenter` commands on Minimum Dashes, and identical in-game dash counts on every Minimum Dashes chapter.
+- **Unreviewed:** Sync-checked locally in Steam Celeste 1.4.0.0 against `VampireFlower/CelesteTAS @ a78f65e` (`9fb92c6`, 2026-12-23) and `Cr33pyCat/celeste-dashless @ 957be79`, not yet submitted to or reviewed by community verifiers.
 
 ## Verify
 
 1. Install Celeste 1.4.0.0, Everest 6771, and CelesteTAS 3.47.1.
-2. For any chapter (`tas/standard/3A.tas`, `tas/standard/6A.tas`, or anything in `tas/min_dashes/`), load the `.tas` file directly in CelesteTAS and run it to `ChapterTime` / `AreaComplete`.
-3. For full-game `Any%`, check out `VampireFlower/CelesteTAS` at `a78f65e19025c57ed31089fdfc2025b38dc17524`, copy the five files from [`tas/standard/any_percent_overlay/`](tas/standard/any_percent_overlay) into the repo root (or apply [`tas/standard/diffs/`](tas/standard/diffs)), and run `0 - Any%.tas` to `OuiJournal`.
+2. For full-game `Any%` (`21:19.811`), check out `VampireFlower/CelesteTAS` at `a78f65e19025c57ed31089fdfc2025b38dc17524`, copy the nine files from [`tas/standard/any_percent_overlay/`](tas/standard/any_percent_overlay) into the repo root (or apply [`tas/standard/diffs/`](tas/standard/diffs)), and run `0 - Any%.tas` to `OuiJournal`.
+3. For any standalone chapter (`tas/standard/3A.tas`, `4A.tas`, `6A.tas`, `6B.tas`, `7A.tas`, or anything in `tas/min_dashes/`), load the `.tas` file directly in CelesteTAS. (`5B.tas` uses `SaveAndQuitReenter` and should be run inside the full-game bundle.)
 
 Check file integrity:
 
@@ -81,8 +87,10 @@ shasum -a 256 -c verification/SHA256SUMS.txt
 <details>
 <summary>Verification logs &amp; notes</summary>
 
-- [`verification/sync_celeste_mega.json`](verification/sync_celeste_mega.json): single Steam sync-check pass covering 20 of 21 files (`status: "success"`) plus `control_6A_old_time.tas` (`status: "wrongTime"`, confirming the checker rejects stale times).
+- [`verification/sync_anypct_75283.json`](verification/sync_anypct_75283.json): full-game `0 - Any%.tas` sync check at `21:19.811 (75,283)` returning `status: "success"` at `OuiJournal`.
+- [`verification/sync_anypct_wrongtime_control.json`](verification/sync_anypct_wrongtime_control.json): negative control where the sync checker rejected a stale `FileTime` (`21:20.100`) and reported the measured in-game time.
+- [`verification/sync_celeste_mega.json`](verification/sync_celeste_mega.json): single Steam sync-check pass covering `6A` (-6f) and 17 of 18 Minimum Dashes chapters (`status: "success"`) plus `control_6A_old_time.tas` (`wrongTime`).
 - [`verification/sync_d2a_standalone.log`](verification/sync_d2a_standalone.log): `D2A_R_SR_U.tas` aborted mid-batch on `SaveAndQuitReenter` when run sequentially after `1C`, and passed `success [AreaComplete]` standalone.
-- [`verification/audit_report.json`](verification/audit_report.json): automated check of `ChapterTime`/`FileTime`, opposite-direction inputs, pause deltas, and `SaveAndQuitReenter` deltas across all 21 files.
+- [`verification/audit_report.json`](verification/audit_report.json): automated check of times and opposite-direction inputs across all 25 files.
 
 </details>
